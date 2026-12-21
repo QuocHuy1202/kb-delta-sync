@@ -25,9 +25,10 @@ Automated pipeline that scrapes support articles from Zendesk Help Center into c
   ```bash
   python main.py --dry-run
   ```
-- **Query assistant via CLI:**
+- **Query assistant via CLI or Web UI:**
   ```bash
   python -m src.uploader --ask "How do I add a YouTube video?"
+  python app.py   # opens http://127.0.0.1:8000
   ```
 - **Docker (runs once and exits `0`):**
   ```bash
