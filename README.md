@@ -47,8 +47,9 @@ Uses Gemini File Search **white-space chunking** configured programmatically via
 
 ## Daily Job Logs
 
-Scheduled daily at `02:00 UTC` via `.github/workflows/daily-sync.yml` (logs `added`, `updated`, `skipped`, and `chunks_embedded`):
-- Latest run logs: `<ADD_YOUR_GITHUB_ACTIONS_OR_CLOUD_LOG_URL_HERE>`
+Scheduled daily at `02:00 UTC` via [.github/workflows/daily-sync.yml](.github/workflows/daily-sync.yml) (logs `added`, `updated`, `skipped`, and `chunks_embedded`, plus a `daily-sync-log` run artifact):
+- Latest run logs: https://github.com/QuocHuy1202/kb-delta-sync/actions/runs/50712911858/job/156487305314
+- All workflow runs: https://github.com/QuocHuy1202/kb-delta-sync/actions/workflows/daily-sync.yml
 
 ## Assistant Sanity Check
 
