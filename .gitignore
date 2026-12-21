@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Generated data (keep manifest.json for delta tracking)
+data/articles/
+
+# Local IDE / agent skills
+.agents/
