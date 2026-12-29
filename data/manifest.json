@@ -136,11 +136,11 @@
     "url": "https://support.optisigns.com/hc/en-us/articles/53293393593491-Refer-Earn-OptiSigns-Referral-Program"
   },
   "53497007807251": {
-    "remote_file_id": "fileSearchStores/optibotkb-kao7wxjd5gxb/documents/53497007807251devicemanagem-j3zdp5u84tow",
-    "sha256": "21cdd8661e76e3032fa28c13f229ec319dfcd7686958304074ff0dfd865fa909",
+    "remote_file_id": "fileSearchStores/optibotkb-kao7wxjd5gxb/documents/53497007807251devicemanagem-394cu20yycin",
+    "sha256": "a8d6802af56574d777fdaf28008d090699105a954474728890749ed5ac958edb",
     "slug": "53497007807251-device-management-and-mass-provisioning",
     "title": "Device Management and Mass Provisioning",
-    "updated_at": "2026-11-25T17:47:47Z",
+    "updated_at": "2026-12-28T22:04:49Z",
     "url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning"
   },
   "53952018650515": {
@@ -176,11 +176,11 @@
     "url": "https://support.optisigns.com/hc/en-us/articles/55416186918163-How-to-Get-a-Microsoft-Teams-Webhook-URL-for-OptiSigns-Broadcast"
   },
   "55447693635731": {
-    "remote_file_id": "fileSearchStores/optibotkb-kao7wxjd5gxb/documents/55447693635731howtodisplayg-awuq2d4q87pd",
-    "sha256": "342af9e3d916fbf1983fee7384c59aeed889c6643a53e18ac712556c1584a730",
+    "remote_file_id": "fileSearchStores/optibotkb-kao7wxjd5gxb/documents/55447693635731howtodisplayg-tru4ezvuggc2",
+    "sha256": "7053d69432251a4a640b585303fe103d4bf6f5b810e4b7a2264b1b75fa5e76ae",
     "slug": "55447693635731-how-to-display-grafana-dashboards-on-optisigns",
     "title": "How to Display Grafana Dashboards on OptiSigns",
-    "updated_at": "2026-11-25T17:12:48Z",
+    "updated_at": "2026-12-28T18:19:10Z",
     "url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns"
   },
   "55450681344915": {
@@ -240,11 +240,11 @@
     "url": "https://support.optisigns.com/hc/en-us/articles/55906396437523-How-to-Use-the-Weather-Radar-App"
   },
   "56493703696659": {
-    "remote_file_id": "fileSearchStores/optibotkb-kao7wxjd5gxb/documents/56493703696659howtodisplayd-80ps6s18783g",
-    "sha256": "6f94d5ed5ee87322de066b7e873b8ad2c01b6efd2b2f53cfdb5b5a514939b25e",
+    "remote_file_id": "fileSearchStores/optibotkb-kao7wxjd5gxb/documents/56493703696659howtodisplayd-ul7huh2v7qiq",
+    "sha256": "6f0920968b80d82e5da0d73680f5789b09bca8ff55646d40aae7daa7a8449462",
     "slug": "56493703696659-how-to-display-datadog-dashboards-on-optisigns",
     "title": "How to Display Datadog Dashboards on OptiSigns",
-    "updated_at": "2026-12-01T04:08:56Z",
+    "updated_at": "2026-12-28T18:18:48Z",
     "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns"
   },
   "56498363329683": {
@@ -318,5 +318,37 @@
     "title": "How to Use Trash to Restore Deleted Content",
     "updated_at": "2026-12-11T18:06:45Z",
     "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content"
+  },
+  "59039625496211": {
+    "remote_file_id": "fileSearchStores/optibotkb-kao7wxjd5gxb/documents/59039625496211forgotyourpas-9lsyf5kio61n",
+    "sha256": "4bbd2430d0adaa80ad9c1cf9bd4bf938d47fa2063a433f0717537bb3e679208b",
+    "slug": "59039625496211-forgot-your-password-or-didn-t-get-the-reset-email",
+    "title": "Forgot Your Password or Didn't Get the Reset Email",
+    "updated_at": "2026-12-28T17:10:52Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email"
+  },
+  "59043693139603": {
+    "remote_file_id": "fileSearchStores/optibotkb-kao7wxjd5gxb/documents/59043693139603optisignsplan-o898fwqjk4wl",
+    "sha256": "942fd118825b72cafc9ffbc3c682d8986bce62e0a5b4e362479c199df6b77e47",
+    "slug": "59043693139603-optisigns-plans-and-pricing",
+    "title": "OptiSigns Plans and Pricing",
+    "updated_at": "2026-12-28T20:08:12Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing"
+  },
+  "59043702015891": {
+    "remote_file_id": "fileSearchStores/optibotkb-kao7wxjd5gxb/documents/59043702015891getanewpairin-a4msiwz19dwn",
+    "sha256": "50843f9240241cc99191fafaec9e1292288bfd1ce2201b68d19720450ce3dde6",
+    "slug": "59043702015891-get-a-new-pairing-code-for-your-screen",
+    "title": "Get a New Pairing Code for Your Screen",
+    "updated_at": "2026-12-28T20:24:28Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen"
+  },
+  "59043718910611": {
+    "remote_file_id": "fileSearchStores/optibotkb-kao7wxjd5gxb/documents/59043718910611muteascreenor-upsnqy33iy9s",
+    "sha256": "c8fff48118a75aa2eda9525f41de2b82e2f670fc5ec7fe639e8df1e3b64ed709",
+    "slug": "59043718910611-mute-a-screen-or-change-its-volume",
+    "title": "Mute a Screen or Change Its Volume",
+    "updated_at": "2026-12-28T20:16:12Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume"
   }
 }
